@@ -5,6 +5,7 @@
 **Preparation:**
 
 **Agenda:**
+- Sprint 0
 
 
 **Resume:**
