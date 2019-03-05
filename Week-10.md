@@ -6,6 +6,7 @@
 
 **Agenda:**
 - Sprint 0
+- Project Planning
 
 
 **Resume:**
