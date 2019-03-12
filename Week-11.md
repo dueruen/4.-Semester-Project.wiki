@@ -8,4 +8,7 @@
 - Analysis of components
 
 **Resume:**
+- Looked at our components, and group them in logical pieces
+- Considered using Design by Contract for our components
+- Begun to describe the different components purpose in our overleaf project.
 
