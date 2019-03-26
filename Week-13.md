@@ -10,3 +10,7 @@
 
 **Resume:**
 - 
+
+**Questions to supervisor**
+- Should we create a Class diagram for the system itself or should we have a class diagram for each component?
+- 
