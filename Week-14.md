@@ -1,4 +1,4 @@
-# Thursday:
+# Tuesday:
 
 **Location:** 
 
