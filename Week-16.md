@@ -1,4 +1,4 @@
-# Tuesday, 02/04 - 2019:
+# Tuesday, 16/04 - 2019:
 
 **Location:** SDU, Ø4-615b-1
 
@@ -9,8 +9,9 @@
 **Agenda:**
 - Have a finished implementation of the simple Map.
 - Create a Player component.
-- Begin planning, and maybe work on the Item component.
+- Begin planning, and maybe work on the Item and NPC component.
 
 **Resume:**
 - A working example of a simple Map was done.
 - The Player component was created in a very simple state.
+- The NPC component was created. 
