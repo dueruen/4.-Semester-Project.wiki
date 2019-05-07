@@ -8,6 +8,7 @@
 
 **Agenda:**
 - Continued work on the issues each member was handed
-- Some members were asked to help other in pair programming.
+- Some members were asked to help others in pair programming.
 
 **Resume:**
+- Aside from the work done to the Map component, the group members mostly planned the implementation of the other components.
