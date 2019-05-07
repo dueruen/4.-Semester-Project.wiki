@@ -1,4 +1,4 @@
-# Tuesday:
+# Tuesday, 19/03 - 2019:
 
 **Location:** SDU, Ø4-615b-1
 
